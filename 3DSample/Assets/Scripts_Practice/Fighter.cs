@@ -15,10 +15,20 @@ public class Fighter
         this.defense = defense;
     }
 
+    public int GetHP()
+    { 
+        return hp;
+    }
+
+    public string GetName()
+    {
+        return name;    
+    }
+
     public int GetDamageTo(Fighter target)
     {
         int damage;
-        damage = attack - defense;
+        damage = attack - target.defense;
         return damage;   // 2. 지우고 작성
     }
 

@@ -231,6 +231,7 @@ GameObject:
   - component: {fileID: 1534698693}
   - component: {fileID: 1534698692}
   - component: {fileID: 1534698691}
+  - component: {fileID: 1534698695}
   m_Layer: 0
   m_Name: Tester
   m_TagString: Untagged
@@ -412,6 +413,24 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Lesson11
   monsterHps: 000000002300000000000000500000000c000000
+--- !u!114 &1534698695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1534698681}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db324f44676f7b34086f18784cc346eb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Battle
+  heroHp: 100
+  heroAttack: 30
+  heroDefense: 10
+  monsterHp: 80
+  monsterAttack: 25
+  monsterDefense: 5
 --- !u!1 &1754191831
 GameObject:
   m_ObjectHideFlags: 0
